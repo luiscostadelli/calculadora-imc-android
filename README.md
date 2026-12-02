@@ -4,6 +4,16 @@ Aplicativo Android simples que calcula o Índice de Massa Corporal (IMC) a parti
 
 Feito como primeiro projeto de estudo de desenvolvimento Android, seguindo o curso gratuito **"Início ao Desenvolvimento de Aplicativos Android com Java"** (Udemy, instrutor Gabriel Ferrari).
 
+## Prints
+
+<p align="center">
+  <img src="screenshots/app-calculadora-imc.png" alt="Tela do app Calculadora IMC" width="260">
+</p>
+
+Trecho do código do botão **Calcular**:
+
+![Código do botão Calcular](screenshots/codigo-calcular-imc.png)
+
 ## Funcionalidades
 
 - Campo para digitar o peso em kg
