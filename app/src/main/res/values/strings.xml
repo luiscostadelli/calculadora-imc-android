@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CalculadoraIMC</string>
+    <string name="msg_validation_height">Informe uma altura válida!</string>
+    <string name="msg_validation_weight">Informe um peso válido!</string>
+</resources>
